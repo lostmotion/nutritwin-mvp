@@ -1,1 +1,3 @@
- 
+ body { font-family: Arial, sans-serif; }
+.card { background: #e9ecef; border: none; }
+.bg-light { background: #f8f9fa; }
